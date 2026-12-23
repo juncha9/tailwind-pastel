@@ -2,7 +2,7 @@
     "name": "tailwind-pastel-v2",
     "displayName": "Tailwind Pastel v2",
     "description": "Highlights Tailwind utility classes by category with distinct colors for visual scanning",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "publisher": "juncha9",
     "license": "MIT",
     "icon": "icon.png",

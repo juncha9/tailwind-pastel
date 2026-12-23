@@ -1,9 +1,9 @@
 {
-    "name": "tailwind-pastel",
-    "displayName": "Tailwind Pastel",
+    "name": "tailwind-pastel-v2",
+    "displayName": "Tailwind Pastel v2",
     "description": "Highlights Tailwind utility classes by category with distinct colors for visual scanning",
     "version": "0.1.1",
-    "publisher": "alkemic-studio",
+    "publisher": "juncha9",
     "license": "MIT",
     "icon": "icon.png",
     "repository": {

@@ -4,6 +4,12 @@ All notable changes to **Tailwind Pastel** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2026-12-23
+
+### Changed
+
+- Moved to the `juncha9` publisher under a new extension ID, `juncha9.tailwind-pastel-v2`. The previous extension, `alkemic-studio.tailwind-pastel`, no longer receives updates, so install this one and uninstall the old one.
+
 ## [0.1.1] - 2026-12-23
 
 ### Changed
@@ -68,6 +74,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
     - Document-level token cache keyed by `TextDocument.version`.
     - Windowed incremental rescan for single-line edits — only the affected ±5 lines are re-extracted, the rest of the cache is shifted by the change delta.
 
+[0.1.2]: https://github.com/juncha9/tailwind-pastel/releases/tag/ver/0.1.2
 [0.1.1]: https://github.com/juncha9/tailwind-pastel/releases/tag/ver/0.1.1
 [0.1.0]: https://github.com/juncha9/tailwind-pastel/releases/tag/v0.1.0
 [0.0.2]: https://github.com/juncha9/tailwind-pastel/releases/tag/v0.0.2
